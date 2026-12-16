@@ -1,11 +1,11 @@
 {
   "today": "2026-12-16",
-  "generated_at": "2026-12-16T00:12:20+09:00",
+  "generated_at": "2026-12-16T18:23:55+09:00",
   "schema": 2,
   "status": {
     "ok": true,
     "warnings": [
-      "한국비철금속협회 fetch 실패: fetch 실패: HTTPSConnectionPool(host='www.nonferrous.or.kr', port=443): Max retries exceeded with url: /stats/?act=sub3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nonferrous.or.kr', port=443) at 0x761d76fa4590>, 'Connection to www.nonferrous.or.kr timed out. (connect timeout=20)'))"
+      "한국비철금속협회 fetch 실패: fetch 실패: HTTPSConnectionPool(host='www.nonferrous.or.kr', port=443): Max retries exceeded with url: /stats/?act=sub3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nonferrous.or.kr', port=443) at 0x738f321c86d0>, 'Connection to www.nonferrous.or.kr timed out. (connect timeout=20)'))"
     ],
     "errors": [],
     "estimated_items": [
@@ -19,12 +19,12 @@
     ]
   },
   "source": {
-    "usd_krw": 1340.199951171875,
+    "usd_krw": 1358.800048828125,
     "usd_krw_fallback": false,
     "allmetal_ok": true,
     "allmetal_count": 24,
-    "allmetal_post_date": "2026-12-11",
-    "allmetal_post_age_days": 5,
+    "allmetal_post_date": "2026-12-16",
+    "allmetal_post_age_days": 0,
     "directscrap_ok": true,
     "directscrap_count": 11,
     "directscrap_data_date": "2026-12-16",
@@ -44,10 +44,10 @@
       "colorFrom": "#F0A95C",
       "colorTo": "#8B4513",
       "unit": "원/kg",
-      "raw": 15984,
+      "raw": 15768,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 14800,
+      "change": -1.4,
+      "gwangju": 14600,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -141,7 +141,7 @@
         14800,
         14800,
         14800,
-        14800
+        14600
       ],
       "historyDates": [
         "2026-09-16",
@@ -337,10 +337,10 @@
       "colorFrom": "#D69150",
       "colorTo": "#6B3410",
       "unit": "원/kg",
-      "raw": 14904,
+      "raw": 14688,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 13800,
+      "change": -1.4,
+      "gwangju": 13600,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -434,7 +434,7 @@
         13800,
         13800,
         13800,
-        13800
+        13600
       ],
       "historyDates": [
         "2026-09-16",
@@ -630,10 +630,10 @@
       "colorFrom": "#A87040",
       "colorTo": "#4A2410",
       "unit": "원/kg",
-      "raw": 13392,
+      "raw": 13176,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 12400,
+      "change": -1.6,
+      "gwangju": 12200,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -727,7 +727,7 @@
         12400,
         12400,
         12400,
-        12400
+        12200
       ],
       "historyDates": [
         "2026-09-16",
@@ -5350,10 +5350,10 @@
       "colorFrom": "#E8C275",
       "colorTo": "#8B6914",
       "unit": "원/kg",
-      "raw": 9612,
+      "raw": 9180,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 8900,
+      "change": -4.5,
+      "gwangju": 8500,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -5447,7 +5447,7 @@
         8900,
         8900,
         8900,
-        8900
+        8500
       ],
       "historyDates": [
         "2026-09-16",
@@ -5643,10 +5643,10 @@
       "colorFrom": "#C9A55A",
       "colorTo": "#6F4E10",
       "unit": "원/kg",
-      "raw": 9180,
+      "raw": 8856,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 8500,
+      "change": -3.5,
+      "gwangju": 8200,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -5740,7 +5740,7 @@
         8500,
         8500,
         8500,
-        8500
+        8200
       ],
       "historyDates": [
         "2026-09-16",
@@ -5936,10 +5936,10 @@
       "colorFrom": "#B5814E",
       "colorTo": "#4A2D14",
       "unit": "원/kg",
-      "raw": 15984,
+      "raw": 15552,
       "rawSource": "추정",
-      "change": 0.0,
-      "gwangju": 14800,
+      "change": -2.7,
+      "gwangju": 14400,
       "priceSource": "올메탈",
       "priceEstimated": false,
       "defaultMargin": 0.8,
@@ -6033,7 +6033,7 @@
         14800,
         14800,
         14800,
-        14800
+        14400
       ],
       "historyDates": [
         "2026-09-15",
@@ -6847,10 +6847,10 @@
       "colorFrom": "#F0F4F9",
       "colorTo": "#8E9AA6",
       "unit": "원/kg",
-      "raw": 1857758,
+      "raw": 1843568,
       "rawSource": "LME",
-      "change": 1.5,
-      "gwangju": 1671982,
+      "change": 0.8,
+      "gwangju": 1659211,
       "priceSource": "LME추정",
       "priceEstimated": true,
       "defaultMargin": 0.8,
@@ -6944,7 +6944,7 @@
         1658176,
         1673114,
         1646835,
-        1671982
+        1659211
       ],
       "historyDates": [
         "2026-09-16",
@@ -7140,10 +7140,10 @@
       "colorFrom": "#FFD700",
       "colorTo": "#8B6914",
       "unit": "원/kg",
-      "raw": 160107987,
+      "raw": 160827241,
       "rawSource": "LME",
-      "change": 1.1,
-      "gwangju": 155304747,
+      "change": 1.6,
+      "gwangju": 156002424,
       "priceSource": "LME추정",
       "priceEstimated": true,
       "defaultMargin": 0.8,
@@ -7237,7 +7237,7 @@
         154544439,
         154544439,
         153588106,
-        155304747
+        156002424
       ],
       "historyDates": [
         "2026-09-16",
@@ -7758,10 +7758,10 @@
       "colorFrom": "#E8E8EC",
       "colorTo": "#9CA3AF",
       "unit": "원/kg",
-      "raw": 55691794,
+      "raw": 55521093,
       "rawSource": "LME",
-      "change": 3.0,
-      "gwangju": 53464122,
+      "change": 2.6,
+      "gwangju": 53300249,
       "priceSource": "LME추정",
       "priceEstimated": true,
       "defaultMargin": 0.8,
@@ -7855,7 +7855,7 @@
         52630212,
         52609785,
         51929113,
-        53464122
+        53300249
       ],
       "historyDates": [
         "2026-09-16",
@@ -8051,10 +8051,10 @@
       "colorFrom": "#D8D9E0",
       "colorTo": "#7A8090",
       "unit": "원/kg",
-      "raw": 38607232,
+      "raw": 38291161,
       "rawSource": "LME",
-      "change": 2.4,
-      "gwangju": 36290798,
+      "change": 1.6,
+      "gwangju": 35993691,
       "priceSource": "LME추정",
       "priceEstimated": true,
       "defaultMargin": 0.8,
@@ -8148,7 +8148,7 @@
         35956012,
         36380061,
         35434745,
-        36290798
+        35993691
       ],
       "historyDates": [
         "2026-09-16",
